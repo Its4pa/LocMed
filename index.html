@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> 
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <title>LocMed | Locação de Equipamentos</title>
+</head>
+<body>
+
+<!--Bootstrap do cabeçalho-->
+<nav id="navbar" class="navbar navbar-dark custom-gradient fixed-top">
+  <div class="container h-100 d-flex align-items-center justify-content-between position-relative">
+    <!--Ícones de contato-->
+    <div id="social-icons" class="d-flex gap-3">
+      <a href="https://www.instagram.com/mediccarealuga/" target="_blank">
+        <img src="instagram.png" alt="Instagram">
+      </a>
+      <a href="https://wa.me/5531996376632" target="_blank">
+        <img src="whatsapp.png" alt="WhatsApp">
+      </a>
+    </div>
+
+    <img id="logo" src="locmed.png" alt="Logo LocMed">
+    <!--Menu lateral-->
+    <button id="menu-button" class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+<!--Menu lateral fechado-->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="menuLateral" aria-labelledby="offcanvasLabel">
+  <div class="offcanvas-header bg-primary text-white">
+    <h5 class="offcanvas-title" id="offcanvasLabel">Menu LocMed</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <!--Menu lateral aberto-->
+  <div class="offcanvas-body">
+    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+      <li class="nav-item">
+        <a class="nav-link text-dark fw-bold border-bottom" href="https://locmedeq.netlify.app/">Tipos de equipamentos</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark fw-bold border-bottom" href="https://locmedm.netlify.app/ ">Marcas parceiras</a>
+      </li>
+      <li class="nav-item mt-4">
+        <a class="btn btn-primary w-100" href="https://wa.me/5531996376632" target="_blank">Falar no WhatsApp</a>
+      </li>
+      <!--Google tradutor-->
+      <li class="nav-item mt-4">
+  <label class="text-dark fw-bold mb-2 d-block" style="font-size: 0.9rem;">Traduzir página:</label>
+  <div id="google_translate_element" class="w-100"></div>
+</li>
+    </ul>
+  </div>
+</div>
+
+<main id="conteudo" class="container">
+  
+  <h2 class="text-center fw-bold mb-5 text-primary">Alguns de nossos produtos</h2>
+
+  <!--Card Bootstrap com carrosel, preço e opção de aumentar a imagem-->
+ <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card produto shadow-sm">
+        <div class="image-container">
+          <div class="carousel-images">
+            <img src="eletrocardiograma.jpg" class="card-img-top active" alt="Desfibrilador BeneHeart D6">
+            <img src="eletrocardiograma1.jpg" class="card-img-top" alt="Desfibrilador BeneHeart D6">
+            <img src="eletrocardiograma2.jpg" class="card-img-top" alt="Desfibrilador BeneHeart D6">
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5>Desfibrilador BeneHeart D6</h5>
+          <p class="text-success fw-bold">R$ 8.500,00</p>
+          <button class="btn btn-primary btn-detalhes" 
+            data-title="Desfibrilador BeneHeart D6" 
+            data-info="É um equipamento indispensável para quem busca segurança e resposta rápida em emergências cardíacas. Ideal para hospitais, clínicas, empresas e espaços públicos, ele foi desenvolvido para atuar com eficiência em casos de parada cardiorrespiratória e arritmias graves. Com tecnologia avançada e operação simplificada, incluindo versões automáticas (DEA), nossos desfibriladores oferecem confiabilidade e agilidade, aumentando significativamente as chances de salvar vidas.">
+            Ver em detalhe
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card produto shadow-sm">
+        <div class="image-container">
+          <div class="carousel-images">
+            <img src="maca.jpg" class="card-img-top active" alt="Maca hospitalar Hillroom">
+            <img src="maca1.jpg" class="card-img-top" alt="Maca hospitalar Hillroom">
+            <img src="maca2.jpg" class="card-img-top" alt="Maca hospitalar Hillroom">
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5>Maca hospitalar Hillroom</h5>
+          <p class="text-success fw-bold">R$ 5.500,00</p>
+          <button class="btn btn-primary btn-detalhes"
+            data-title="Maca hospitalar Hillroom" 
+            data-info="É a escolha perfeita para garantir o transporte seguro, confortável e eficiente de pacientes. Fabricada com materiais de alta resistência e design ergonômico, ela proporciona estabilidade durante o deslocamento e praticidade no dia a dia dos profissionais de saúde. Disponível em modelos com ajuste de altura, inclinação e sistemas de travamento, nossas macas atendem às mais diversas necessidades com qualidade e durabilidade.">
+            Ver em detalhe
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card produto shadow-sm">
+        <div class="image-container">
+          <div class="carousel-images">
+            <img src="cilindro.jpg" class="card-img-top active" alt="Cilindro de Oxigênio">
+            <img src="cilindro1.jpg" class="card-img-top" alt="Cilindro de Oxigênio">
+            <img src="cilindro2.jpg" class="card-img-top" alt="Cilindro de Oxigênio">
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5>Cilindro de Oxigênio</h5>
+          <p class="text-success fw-bold">R$ 1.750,00</p>
+          <button class="btn btn-primary btn-detalhes"
+            data-title="Cilindro de Oxigênio" 
+            data-info="Indicado para hospitais, clínicas e uso domiciliar, ele é ideal para pacientes que necessitam de suporte respiratório em diferentes situações. Trabalhamos com cilindros de alta qualidade, disponíveis em diversos tamanhos e capacidades, garantindo praticidade, confiabilidade e conformidade com as normas de segurança.">
+            Ver em detalhe
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <!--Fundo opaco ao dar zoom no botão ver detalhes-->
+  <div id="imageModal" class="image-modal">
+    <div class="custom-modal-card">
+      <span class="close-modal">&times;</span>
+      
+      <!--Botões para passar para a próxima imagem e voltar-->
+      <div class="modal-image-wrapper">
+        <button class="modal-nav prev-btn">&#10094;</button>
+        <img class="modal-content" id="zoomedImage">
+        <button class="modal-nav next-btn">&#10095;</button>
+      </div>
+
+      <!--Area para mostrar nome edescrição dos produtos-->
+      <div class="modal-info-wrapper">
+        <h3 id="modalTitle" class="fw-bold text-primary">Nome do Equipamento</h3>
+        <p id="modalDescription" class="text-muted">Descrição do equipamento</p>
+      </div>
+    </div>
+  </div>
+
+  <!--Botão extra para abrir menu lateral-->
+  <div class="text-center my-5">
+    <button class="btn btn-outline-primary btn-lg" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">Mais opções</button>
+  </div>
+
+  <hr>
+  <br>
+
+    <!--Carrosel para mostrar as marcas parceiras-->
+  <h2 class="text-center fw-bold mb-5 text-primary">Nossas marcas parceiras</h2>
+  <div class="logos">
+    <div class="logos-slide">
+      <a href="https://www.abbottbrasil.com.br/"><img src="abbot.jpg" alt="Abbott"/></a>
+      <a href="https://www.baxter.com.br/pt-br"><img src="baxter.jpg" alt="Baxter"/></a>
+      <a href="https://pt.braun.com/pt-pt"><img src="braun.jpg" alt="Braun"/></a>
+      <a href="https://freseniusmedicalcare.com/pt-br/"><img src="fresenius.jpg" alt="Fresenius"/></a>
+      <a href="https://www.medtronic.com/br-pt/index.html"><img src="medtronic.jpg" alt="Medtronic"/></a>
+      <a href="https://cleanmedical.com.br/"><img src="clean.jpg" alt="Clean"/></a>
+      <a href="https://www.roche.com.br/"><img src="roche.jpg" alt="Roche"/></a>
+      <a href="https://telemedicinamorsch.com.br/"><img src="telemedicina.jpg" alt="Telemedicina"/></a>
+    </div>
+  </div>
+
+  <!--Seção sobre nós-->
+<section class="container my-5">
+  <h2 class="text-center fw-bold mb-5 text-primary">Sobre nós</h2>
+  <div class="row justify-content-center">
+    <div class="col-lg-10"> <p class="text-center lead">
+        Na LocMed, acreditamos que cuidar da saúde é também garantir acesso rápido, seguro e eficiente aos recursos certos. Desde o início da nossa trajetória, nossa missão é transformar a forma como hospitais, clínicas e profissionais da saúde acessam equipamentos médicos, oferecendo soluções flexíveis que vão além da simples locação. Combinamos tecnologia, manutenção rigorosa e um atendimento atento aos detalhes para assegurar que cada equipamento — de uso básico a alta complexidade — esteja sempre pronto para atender com excelência.
+        Nosso compromisso é com a sua confiança e tranquilidade. Contamos com uma equipe especializada e suporte ágil para acompanhar cada etapa, desde a escolha dos equipamentos até a assistência contínua. Na LocMed, não oferecemos apenas aparelhos, entregamos eficiência, segurança e suporte completo, contribuindo para que você possa focar no que realmente importa: salvar vidas e proporcionar bem-estar com qualidade e responsabilidade.
+      </p>
+    </div>
+  </div>
+</section>
+
+  <!--Vídeo de apresentação-->
+  <div class="video my-5">
+    <video autoplay muted loop playsinline controls class="rounded shadow w-100 mx-auto d-block" style="max-width: 700px;">
+      <source src="videoplayback.mp4" type="video/mp4">
+      Seu navegador não suporta vídeos.
+    </video>
+  </div>
+
+<!--Rodapé com Bootstrap implementado-->
+<footer class="text-center p-5 custom-gradient text-white">
+  <p>&copy; 2025-2026. Todos direitos reservados.</p>
+  <p class="mb-2">contato@locmed.com.br</p>
+  
+  <img src="locmed.png" alt="Logo Footer" class="mb-1" style="height: 100px;">
+
+  <!--Ícones de contato-->
+  <div class="footer-icons mt-0">
+    <a href="https://wa.me/5531996376632" target="_blank" class="mx-2">
+      <img src="whatsapp.png" alt="WhatsApp"></a>
+    <a href="https://www.instagram.com/mediccarealuga/" target="_blank" class="mx-2">
+      <img src="instagram.png" alt="Instagram"></a>
+  </div>
+</footer>
+
+<!--Link para BootsTrap e JavaScript-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js" defer></script>
+
+<!--Script para o Google Tradutor-->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt', // Língua original da página
+        includedLanguages: 'en,es,pt', // Línguas disponíveis
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE, // Mantém o layout simples
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+</script>
+
+<!--Link Google tradutor-->
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
